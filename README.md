@@ -9,7 +9,7 @@
 
 - 🤝 I’m exploring the field of **AI and Machine Learning**
 
-- 💬 Ask me about **Python, DSA, Machine Learning**
+- 💬 Ask me about **Python, AI, Machine Learning**
 
 - 📫 How to reach me **shreyasingh.datascience@gmail.com**
 
